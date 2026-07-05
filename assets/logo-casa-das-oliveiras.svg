@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" width="560" height="260">
+  <title>Casa das Oliveiras</title>
+
+  <rect x="0" y="0" width="560" height="260" fill="#faf6ec"/>
+
+  <g fill="none" stroke="#5c6b34" stroke-linecap="round" stroke-linejoin="round">
+    <!-- upper edge of the leaf, drawn loose and slightly uneven -->
+    <path d="M 95,140 C 118,88 168,66 214,84 C 232,91 240,100 244,108"
+          stroke-width="4.5"/>
+
+    <!-- lower edge, not quite meeting the upper stroke -->
+    <path d="M 100,146 C 126,182 176,190 218,168 C 234,160 240,150 242,140"
+          stroke-width="4"/>
+
+    <!-- central vein, a single loose sweep that overshoots the tip -->
+    <path d="M 88,142 C 130,128 178,124 226,120 C 236,119 246,120 254,124"
+          stroke-width="3"/>
+
+    <!-- short stray mark at the base, hand-drawn imperfection -->
+    <path d="M 92,150 C 98,158 104,162 112,163" stroke-width="3"/>
+  </g>
+
+  <text x="150" y="215" font-family="Georgia, 'Times New Roman', serif" font-style="italic"
+        font-size="40" fill="#5c6b34" letter-spacing="0.5">Casa das Oliveiras</text>
+</svg>
